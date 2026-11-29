@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emma Martinez, artist</title>
+<meta name="description" content="Paintings, prints, charcoal drawings, and weavings by Emma Martinez, plus Woven Memory, an AI-assisted project built from family photos.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+<div class="wrap">
+  <header class="top">
+    <a class="name" href="/">Emma Martinez</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="woven-memory/">Woven Memory</a>
+      <a href="#about">About</a>
+      <a href="https://www.instagram.com/artby_._em/" rel="noopener">Instagram</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hello">
+      <div>
+        <h1 id="hello">Emma Martinez</h1>
+        <p>I paint, print, draw, and weave, often starting from old family photographs.</p>
+        <p class="lede-small">Muted color with a jolt of something vivid, fluid marks against careful ones, and a habit of cutting images into strips and weaving them back together.</p>
+      </div>
+      <figure style="margin:0">
+        <div class="loom" id="loom" role="img"
+             aria-label="My wagon painting and an ink wash, cut into strips and woven over and under each other"
+             data-warp="images/work/wagon-painting-from-family-photo.jpg"
+             data-weft="images/work/ink-wash-abstract.jpg"></div>
+        <figcaption class="loom-caption">The red wagon, woven with an ink pour.</figcaption>
+      </figure>
+    </section>
+
+    <section class="block" id="work" aria-labelledby="work-h">
+      <div class="block-head">
+        <h2 id="work-h">Work</h2>
+        <div class="filters" role="group" aria-label="Show work by medium">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="painting" aria-pressed="false">Painting</button>
+          <button type="button" data-filter="print" aria-pressed="false">Prints</button>
+          <button type="button" data-filter="drawing" aria-pressed="false">Drawing</button>
+          <button type="button" data-filter="weaving" aria-pressed="false">Weaving</button>
+        </div>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="block" id="woven" aria-labelledby="woven-h">
+      <div class="feature">
+        <img src="images/woven/pour-412-diagonal-sm.jpg" width="900" height="738"
+             alt="Woven Memory: the wagon painting woven in a diagonal pattern with strips of burgundy, mauve, periwinkle, and chartreuse color">
+        <div>
+          <h2 id="woven-h">Woven Memory</h2>
+          <p>An AI-assisted project. I gave an AI my palette, my moods, and photos of fifteen pieces, and asked it to work in my style. It turned my photo-weaving technique into a digital loom that weaves family images with pours of color.</p>
+          <div class="actions">
+            <a class="btn solid" href="woven-memory/">See the project</a>
+            <a class="btn" href="woven-memory/studio/">Try the loom</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="about" aria-labelledby="about-h">
+      <div class="about">
+        <h2 id="about-h">About</h2>
+        <div>
+          <p>I'm an artist from Colorado. A lot of my work comes back to home: Denver, the mountains, and the people in our old family photos, which I recreate in paint with the softened color of old film.</p>
+          <p>I move between oil painting, printmaking, charcoal, and the loom. The thread running through all of it is a pull between control and fluidity: tight rendering next to loose ink, grids and checkerboards next to hand-dyed indigo.</p>
+          <p>The colors I keep returning to:</p>
+          <div class="palette" role="img" aria-label="My palette: burgundy, mauve, periwinkle, deep green, chartreuse, orange, and pink">
+            <span style="background:#5e1f2d"></span><span style="background:#9c7a8b"></span><span style="background:#7d86b8"></span><span style="background:#22402f"></span><span style="background:#bec93a"></span><span style="background:#de782c"></span><span style="background:#e296a8"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="end">
+    <span>&copy; <span id="year">2026</span> Emma Martinez</span>
+    <a href="https://www.instagram.com/artby_._em/" rel="noopener">@artby_._em on Instagram</a>
+  </footer>
+</div>
+
+<dialog class="lightbox" id="lightbox" aria-label="Artwork">
+  <img src="" alt="">
+  <div class="lightbox-bar">
+    <p></p>
+    <div class="nav">
+      <button type="button" data-prev aria-label="Previous piece">Previous</button>
+      <button type="button" data-next aria-label="Next piece">Next</button>
+      <button type="button" data-close>Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="works.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

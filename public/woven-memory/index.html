@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woven Memory, Emma Martinez</title>
+<meta name="description" content="Woven Memory: an AI-assisted project that weaves family images with pours of color, built by context stuffing an AI with my own art and palette.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="name" href="../">Emma Martinez</a>
+    <nav aria-label="Main">
+      <a href="../#work">Work</a>
+      <a href="./" aria-current="page">Woven Memory</a>
+      <a href="../#about">About</a>
+      <a href="https://www.instagram.com/artby_._em/" rel="noopener">Instagram</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="title" style="align-items:center">
+      <div>
+        <h1 id="title" style="font-size:clamp(3rem,8vw,6.2rem)">Woven Memory</h1>
+        <p>A family painting cut into strips and woven with a pour of color, made with an AI that was fed my own work.</p>
+        <div class="actions">
+          <a class="btn solid" href="studio/">Try the loom</a>
+        </div>
+      </div>
+      <img src="../images/woven/pour-412-over-under.jpg" width="1500" height="1230"
+           alt="The red wagon painting woven over and under with strips of burgundy, mauve, periwinkle, and chartreuse">
+    </section>
+
+    <article class="prose">
+      <h2>The idea</h2>
+      <p>In my photo weavings, I cut a photograph into strips and weave it back together on tree bark. Woven Memory does the same thing digitally. It takes a family image, starting with my painting of a man pulling a child in a red wagon, recreated from an old family photo, and weaves it over and under with strips of fluid color in my palette. The image is toned like faded film, with grain and a light leak.</p>
+
+      <h2>How I gave the AI my style</h2>
+      <p>The assignment was to use context stuffing: give an AI my taste all at once, so it imitates me instead of producing something generic. My context was a short style pack and photos of fifteen of my pieces:</p>
+      <div class="sources" role="list" aria-label="Some of the artwork I gave the AI">
+        <img role="listitem" src="../images/work/photo-weaving-on-bark-sm.jpg" alt="Photo weaving on bark" loading="lazy">
+        <img role="listitem" src="../images/work/indigo-weaving-open-rows-sm.jpg" alt="Indigo weaving with open rows" loading="lazy">
+        <img role="listitem" src="../images/work/wagon-painting-from-family-photo-sm.jpg" alt="The red wagon painting" loading="lazy">
+        <img role="listitem" src="../images/work/ink-wash-abstract-sm.jpg" alt="Ink wash" loading="lazy">
+        <img role="listitem" src="../images/work/spare-sardines-print-sm.jpg" alt="Spare Sardines print" loading="lazy">
+      </div>
+      <ul>
+        <li><strong>Colors:</strong> muted colors mixed with vibrancy; mauve, deep burgundy, chartreuse, orange, periwinkle blue, deep green, and pink.</li>
+        <li><strong>Mood:</strong> bold, fluid, unique.</li>
+        <li><strong>Subjects:</strong> home in Colorado and old family photos recreated as paintings.</li>
+        <li><strong>Inspiration:</strong> family photos and old film photography.</li>
+        <li><strong>Not for me:</strong> landscapes.</li>
+      </ul>
+      <p>From that, the AI picked out the threads running through my work: weaving and grids, family memory painted like old film, and fluid ink against controlled rendering. It proposed weaving a family image with a pour of color.</p>
+
+      <h2>Process</h2>
+      <ol>
+        <li><strong>Physical, then digital.</strong> I first planned a physical piece with the AI as planner, then switched to digital so the AI could make the piece directly and I could revise it.</li>
+        <li><strong>A loom instead of one image.</strong> The AI built an interactive tool where I make the decisions: weave pattern, strip size, gaps, hand-cut wobble, how muted or vivid the color is, film fade, grain, and light leak.</li>
+        <li><strong>Iterating.</strong> I tried to abstract the art as far as possible from the original painting, and experimented with a paper-like version and a more digital version.</li>
+      </ol>
+      <div class="pair">
+        <figure style="margin:0">
+          <img src="../images/woven/pour-412-over-under-sm.jpg" width="900" height="738" loading="lazy" alt="Over-under weave of the wagon painting and color strips">
+          <figcaption>Pour 412, over-under</figcaption>
+        </figure>
+        <figure style="margin:0">
+          <img src="../images/woven/pour-412-diagonal-sm.jpg" width="900" height="738" loading="lazy" alt="Diagonal weave of the wagon painting and color strips">
+          <figcaption>Pour 412, diagonal</figcaption>
+        </figure>
+      </div>
+
+      <h2>What went wrong along the way</h2>
+      <ol>
+        <li><strong>Wrong photo.</strong> The first version wove my sneaker study instead of the wagon painting, because the AI mixed up two file names.</li>
+        <li><strong>An oil slick, not ink.</strong> The first color pour was busy marbling with harsh outlines, nothing like my ink washes. Larger, slower shapes and softer edges fixed it.</li>
+        <li><strong>A slider that did nothing.</strong> The muted-to-vivid control barely changed anything, because of a bug in how the accent colors were mixed in.</li>
+        <li><strong>File formats.</strong> My iPhone photos were HEIC files that the AI couldn't read until they were converted.</li>
+      </ol>
+
+      <h2>Reflection</h2>
+      <blockquote class="quote">
+        <p>I was really pleased with how accurately it reproduced my most-used color palette and style, only through feeding it a few samples of my art, most of which were in black and white. I do wish it had made a piece of art inspired by my work rather than something interactive, but I was extremely impressed with what it created with the little information I gave it.</p>
+        <footer>From my build notes</footer>
+      </blockquote>
+
+      <h2>How the loom works</h2>
+      <p>Everything is drawn in the browser on an HTML canvas. The color pour is generated from layered noise that is bent back into itself so it flows like liquid, then mapped onto my palette with darker edges like watercolor tide lines. The film look softens saturation, lifts the blacks, warms highlights, and tints shadows mauve. The weave draws the horizontal strips, then the vertical strips, then redraws each crossing where a horizontal strip passes over, with soft shadows so the strips read as paper.</p>
+      <div class="actions" style="margin-bottom:4rem">
+        <a class="btn solid" href="studio/">Try the loom</a>
+        <a class="btn" href="../#work">Back to all work</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="end">
+    <span>&copy; 2026 Emma Martinez</span>
+    <a href="https://www.instagram.com/artby_._em/" rel="noopener">@artby_._em on Instagram</a>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+// Your artwork, in the order it appears in the gallery.
+// To change a title or description, edit the text between the quotes.
+// "kind" decides which filter button shows the piece: painting, print, drawing, or weaving.
+window.WORKS = [
+  { file: "wagon-painting-from-family-photo", w: 1600, h: 1312, kind: "painting",
+    title: "The red wagon", detail: "Painting, recreated from an old family photo" },
+  { file: "taking-a-breather-print", w: 506, h: 640, kind: "print",
+    title: "Taking a Breather", detail: "Print, edition of 5" },
+  { file: "indigo-weaving-open-rows", w: 480, h: 640, kind: "weaving",
+    title: "Indigo, open rows", detail: "Hand-dyed loom weaving with copper thread" },
+  { file: "spare-sardines-print", w: 515, h: 640, kind: "print",
+    title: "Spare Sardines", detail: "Print, artist's proof, 2025" },
+  { file: "photo-weaving-on-bark", w: 484, h: 640, kind: "weaving",
+    title: "Woven bark", detail: "Photograph cut into strips and woven, placed on a tree" },
+  { file: "donuts-painting", w: 1154, h: 1600, kind: "painting",
+    title: "Donuts", detail: "Painting" },
+  { file: "charcoal-figure-in-doorway", w: 640, h: 480, kind: "drawing",
+    title: "In the doorway", detail: "Charcoal" },
+  { file: "mermaids-in-a-can-print", w: 512, h: 640, kind: "print",
+    title: "Mermaids in a Can", detail: "Print, artist's proof" },
+  { file: "indigo-weaving-copper-diagonal", w: 1200, h: 1600, kind: "weaving",
+    title: "Indigo, copper line", detail: "Hand-dyed loom weaving" },
+  { file: "sneakers-in-a-box-painting", w: 1200, h: 1600, kind: "painting",
+    title: "Sneakers in a box", detail: "Painting" },
+  { file: "ink-wash-abstract", w: 640, h: 462, kind: "drawing",
+    title: "Ink pour", detail: "Ink wash on paper" },
+  { file: "paper-squares-woven-on-tree", w: 486, h: 640, kind: "weaving",
+    title: "Checker on bark", detail: "Paper squares woven on a tree trunk" },
+  { file: "sneaker-studies", w: 1200, h: 1600, kind: "painting",
+    title: "Sneaker studies", detail: "Two paintings on paper" },
+  { file: "gestural-charcoal", w: 1200, h: 1600, kind: "drawing",
+    title: "Gesture", detail: "Charcoal" },
+  { file: "charcoal-still-life", w: 1200, h: 1600, kind: "drawing",
+    title: "After David", detail: "Charcoal study" }
+];
